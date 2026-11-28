@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0a0c10" />
+<meta property="og:title" content="Atlante della docenza — inbreeding e qualità dei corsi di laurea" />
+<meta property="og:description" content="Analisi dell'Academic Inbreeding, della composizione della docenza e degli esiti occupazionali AlmaLaurea nei corsi di laurea dell'Università di Bologna." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="./data.js" as="script" />
+<title>Atlante della docenza — qualità e fragilità dei corsi di laurea</title>
+<meta name="description" content="Analisi dell'Academic Inbreeding e della composizione della docenza nei corsi di laurea dell'Università di Bologna." />
+<link rel="stylesheet" href="./style.css" />
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js" } }
+</script>
+</head>
+<body>
+<div id="grain"></div>
+
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span class="brand-text">Atlante della docenza<em>osservatorio sui corsi di laurea</em></span>
+  </a>
+  <nav class="mainnav" id="mainnav">
+    <a href="#/" data-nav="home">Panoramica</a>
+    <a href="#/atenei" data-nav="uni">Atenei</a>
+    <a href="#/metodo" data-nav="method">Metodo</a>
+  </nav>
+  <div class="topmeta" id="topmeta"></div>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="footer">
+  <div>
+    <strong>Atlante della docenza</strong> — dati pubblici da corsi.unibo.it e unibo.it/sitoweb.
+    Analisi indipendente, non un giudizio di valore sui singoli docenti.
+  </div>
+  <div id="footmeta" class="mono"></div>
+</footer>
+
+<div id="tooltip" class="tooltip" role="tooltip" aria-hidden="true"></div>
+<div id="loading" class="loading"><span></span>Carico i dati…</div>
+
+<script src="./data.js" onerror="this.remove()"></script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
